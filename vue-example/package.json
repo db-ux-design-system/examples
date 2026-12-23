@@ -13,14 +13,14 @@
     "@db-ux/core-foundations": "6.7.0",
     "@db-ux/v-core-components": "6.7.0",
     "sass": "^1.109.0",
-    "vue": "^3.5.47"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@db-ux/agent-cli": "6.7.0",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "esbuild": "^0.28.2",
     "typescript": "^6.0.3",
-    "vite": "^8.4.3",
-    "vue-tsc": "^3.4.1"
+    "vite": "^8.4.4",
+    "vue-tsc": "^3.4.3"
   }
 }
