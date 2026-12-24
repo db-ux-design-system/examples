@@ -18,13 +18,13 @@
     "@tailwindcss/vite": "^4.3.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "7.18.7"
+    "react-router-dom": "7.18.8"
   },
   "devDependencies": {
     "@db-ux/agent-cli": "6.7.0",
     "@db-ux/core-foundations": "6.7.0",
     "@db-ux/core-vite-plugin": "6.7.0",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.72.1",
@@ -35,6 +35,6 @@
     "eslint-plugin-react-refresh": "^0.5.8",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   }
 }
