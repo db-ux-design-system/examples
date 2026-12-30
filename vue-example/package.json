@@ -12,7 +12,7 @@
     "@db-ux/core-components": "6.7.0",
     "@db-ux/core-foundations": "6.7.0",
     "@db-ux/v-core-components": "6.7.0",
-    "sass": "^1.109.0",
+    "sass": "^2.3.0",
     "vue": "^3.5.48"
   },
   "devDependencies": {
